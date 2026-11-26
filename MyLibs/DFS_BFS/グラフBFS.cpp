@@ -88,7 +88,7 @@ int main() {
     dist[s] = 0;
     que.push(s);
     while (!que.empty()) {
-        int v = que.front();
+        int v = que.front();    // 直後にpopするので，コピーした値を保存
         que.pop();
 
         for (int nv : adj[v]) {
